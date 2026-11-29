@@ -156,6 +156,32 @@ Ich leite das Projekt DAISY bei der Bochum Wirtschaftsentwicklung und konzentrie
 <div class="daisy-person-photo"><img src="assets/img/staff/Gregor_Maehler.jpg" alt="" loading="lazy"></div>
 </div>
 
+<div class="daisy-person" markdown="1">
+<div class="daisy-person-text" markdown="1">
+
+#### Sabrina Niehaus
+
+<p class="daisy-person-role">Stakeholder Managerin</p>
+
+Als Stakeholder Managerin im Projekt DAISY bin ich die Schnittstelle zwischen dem Projektteam und den Mitarbeitenden der Bochum Wirtschaftsentwicklung. Ich bringe ihre Anforderungen und Erfahrungen mit KI-Anwendungen in das Projekt ein und fördere den Austausch zwischen den Beteiligten. So unterstütze ich die Entwicklung praxisnaher Lösungen und ihre Akzeptanz im Arbeitsalltag.
+
+</div>
+<div class="daisy-person-photo"><img src="assets/img/staff/Sabrina_Niehaus.jpg" alt="" loading="lazy"></div>
+</div>
+
+<div class="daisy-person" markdown="1">
+<div class="daisy-person-text" markdown="1">
+
+#### Michael Schlagenhauf
+
+<p class="daisy-person-role">User-Suppport</p>
+
+Ich arbeite im User-Support bei der Bochum Wirtschaftsentwicklung. Der tägliche Kontakt zu den Kolleginnen und Kollegen gibt mir Einblicke in deren Arbeit und die Bedarfe hinsichtlich des Einsatzes von KI-Systemen. Diese Erfahrungen möchte ich in Einklang mit den gesetzlichen Rahmenbedingungen bringen, um die Menschen und Unternehmen zu schützen und die Arbeitswelt effizient zu gestalten.
+
+</div>
+
+</div>
+
 
 </div>
 

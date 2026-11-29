@@ -153,6 +153,32 @@ I  lead the DAISY project at Bochum Economic Development, focusing on secure, pr
 <div class="daisy-person-photo"><img src="assets/img/staff/Gregor_Maehler.jpg" alt="" loading="lazy"></div>
 </div>
 
+<div class="daisy-person" markdown="1">
+<div class="daisy-person-text" markdown="1">
+
+#### Sabrina Niehaus
+
+<p class="daisy-person-role">Stakeholder Manager</p>
+
+As Stakeholder Manager for the DAISY project, I act as the link between the project team and staff at Bochum Wirtschaftsentwicklung. I bring their requirements and experience with AI applications into the project and facilitate dialogue between stakeholders. In doing so, I support the development of practical solutions and encourage their adoption in day-to-day work.
+
+</div>
+<div class="daisy-person-photo"><img src="assets/img/staff/Sabrina_Niehaus.jpg" alt="" loading="lazy"></div>
+</div>
+
+<div class="daisy-person" markdown="1">
+<div class="daisy-person-text" markdown="1">
+
+#### Michael Schlagenhauf
+
+<p class="daisy-person-role">User-Suppport</p>
+
+I work in User Support at Bochum Economic Development. My daily interactions with colleagues provide me with valuable insights into their work and their needs regarding the use of AI systems. I aim to combine these practical experiences with the applicable legal and regulatory requirements to protect people and businesses while helping to create a more efficient working environment.
+
+</div>
+
+</div>
+
 </div>
 
 </div>
