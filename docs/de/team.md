@@ -75,6 +75,7 @@ Ich übernehme im Projekt die Leitung des organisationspsychologischen Parts, ak
 Als Psychologe und wissenschaftlicher Mitarbeiter an der Universität Witten/Herdecke beschäftige ich mich im DAISY-Projekt mit den organisationspsychologischen Entscheidungsprozessen bei der Einführung von AI-as-a-Service-Systemen. Dabei untersuche ich, welche Kriterien Entscheidungsträger:innen bei der Auswahl und Einführung solcher Systeme berücksichtigen, wie sie Chancen und Risiken abwägen und welche Rolle Datenschutz und die Interessen der Beschäftigten dabei spielen. Ziel ist es, besser zu verstehen, wie Organisationen KI-Systeme verantwortungsvoll, datenschutzsensibel und menschengerecht einführen können.
 
 </div>
+<div class="daisy-person-photo"><img src="assets/img/staff/Lukas_Bring.jpg" alt="" loading="lazy"></div>
 </div>
 
 </div>

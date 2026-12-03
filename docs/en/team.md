@@ -77,6 +77,7 @@ I am leading the organizational psychology component of the project, currently f
 As a psychologist and research associate at Witten/Herdecke University within the DAISY project, I focus on the organizational psychology of decision-making when companies adopt AI-as-a-Service systems. I investigate the criteria decision-makers use when they select and introduce these systems, how they weigh opportunities against risks, and what role data protection and employees’ interests play in those decisions. The goal is to better understand how organizations can introduce AI systems responsibly, with care for data privacy and for the people who work with them.
 
 </div>
+<div class="daisy-person-photo"><img src="assets/img/staff/Lukas_Bring.jpg" alt="" loading="lazy"></div>
 </div>
 
 </div>
